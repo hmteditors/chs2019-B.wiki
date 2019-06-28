@@ -5,6 +5,3 @@ Some pages that might help with reading *Iliad* 17:
 An online version of the LSJ lexicon that might be useful (make with HMT Technology™!!)
 
 <http://folio2.furman.edu/lsj/index.html>
-
-Click on this for Scholia!!!
-<file:///C:/Users/abiga/Desktop/hmt-work/chs2019-B/reference/erbse-iliad-17.html>
